@@ -18,7 +18,7 @@ targets:
     settings:
       base:
         PRODUCT_NAME: Catscale
-        PRODUCT_BUNDLE_IDENTIFIER: com.catscale.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.clarity.photoenhancer
         EXECUTABLE_NAME: Catscale
         MARKETING_VERSION: "0.0.2"
         CURRENT_PROJECT_VERSION: "2"

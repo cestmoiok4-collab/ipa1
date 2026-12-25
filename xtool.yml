@@ -1,5 +1,5 @@
 version: 1
-bundleID: com.catscale.app
+bundleID: com.clarity.photoenhancer
 product: Catscale
 infoPath: Catscale-Info.plist
 entitlementsPath: Catscale.entitlements
