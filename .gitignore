@@ -1,0 +1,47 @@
+# Xcode & Apple
+build/
+DerivedData
+xcuserdata
+*.xcodeproj
+*.xcworkspace
+*.xccheckout
+*.xcuserstate
+*.xcscmblueprint
+.DS_Store
+
+# SwiftPM & xtool
+.build/
+xtool/
+dist/
+*.ipa
+Payload/
+payload/
+build_output/
+
+# Large Model Files, Python & Tooling
+.model_cache/
+ModelsDownload/
+CatML/
+to-be-uploaded/
+*.mlpackage
+*.mlmodel
+*.mlmodelc
+*.bin
+*.param
+*.onnx
+*.pth
+*.zip
+*.log
+
+# Explicitly track bundled offline models
+!Sources/Catscale/Resources/
+!Sources/Catscale/Resources/*.mlmodel
+
+# Python & IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+*.swp
+*~
